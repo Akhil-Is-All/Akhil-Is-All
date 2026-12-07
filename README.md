@@ -7,7 +7,7 @@ I’m a Full Stack Developer with 1+ year of professional experience building we
 I enjoy developing practical software that solves real-world problems, from business workflows and admin panels to full-stack web applications.
 
 - 💼 Currently working at **Ainosof Technology**
-- 💻 Working with PHP, CodeIgniter, Laravel, JavaScript and MySQL
+- 💻 Working with Node.js, PHP, CodeIgniter, Laravel, JavaScript and MySQL
 - 🌱 Building independent projects using React.js, Node.js, Express.js and MongoDB
 - 🔧 Interested in backend development, API integrations and scalable web applications
 - 🎯 Open to Full Stack Developer and Web Developer opportunities
